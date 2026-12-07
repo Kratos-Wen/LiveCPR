@@ -1,0 +1,16 @@
+# Directory that holds annotations/ and videos/ after `livecpr download`.
+data_root: LiveCPR
+
+# Directory of the Ego-Exo4D release (contains takes/). Only needed to run a model on the
+# Ego-Exo4D takes: their video and rescuer speech are read from there.
+egoexo_root: null
+
+# Recordings to use: all, hospital, egoexo4d or public.
+source: all
+
+# Standard that defines which rubric items are scored:
+# consensus, hospital, cn_public, aha_provider or aha_lay.
+standard: consensus
+
+# Response window W in seconds: after a reminder the system stays silent this long.
+window: 10.0
